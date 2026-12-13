@@ -1,0 +1,20 @@
+driver:
+  enabled: false
+
+toolkit:
+  enabled: false
+
+devicePlugin:
+  enabled: true
+
+dcgmExporter:
+  enabled: true
+
+gfd:
+  enabled: true
+
+mig:
+  strategy: single
+
+operator:
+  defaultRuntime: containerd
