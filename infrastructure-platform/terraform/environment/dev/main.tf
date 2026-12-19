@@ -114,3 +114,17 @@ module "cpu_nodes" {
     module.eks
   ]
 }
+
+module "gpu_nodegroup" {
+  source = "../../modules/gpu-nodegroups"
+
+  cluster_name = module.eks.cluster_name
+
+  # Fixed module outputs to match your existing IAM and EKS modules
+  node_role_arn = module.iam.eks_node_role_arn
+  subnet_ids    = module.vpc.private_subnet_ids
+
+  depends_on = [
+    module.eks
+  ]
+}

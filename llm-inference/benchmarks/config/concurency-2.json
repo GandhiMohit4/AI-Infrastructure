@@ -1,0 +1,12 @@
+{
+  "name": "baseline-concurrency-2",
+  "base_url": "http://localhost:8000/v1",
+  "model": "qwen-1.5b",
+  "concurrency": 2,
+  "num_prompts": 20,
+  "warmup_requests": 2,
+  "max_tokens": 128,
+  "temperature": 0,
+  "prompt": "Explain how Kubernetes schedules a GPU workload. Cover node selectors, taints, tolerations, GPU resource requests, and the NVIDIA device plugin.",
+  "request_timeout_seconds": 300
+}
